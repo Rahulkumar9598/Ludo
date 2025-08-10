@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 650px;
+            width: 650px;
+            margin: 10px auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            /* border: 2px solid black; */
+        }
+         .container1,.container3{
+            height: 40%;
+            width: 100%;
+            display: flex;
+            /* justify-content: center;
+            align-items: center; */
+        }
+        .container2{
+            height: 20%;
+            width: 100%;
+            display: flex;
+            /* background-color: aquamarine; */
+        }
+       
+        .row1-col1,
+        .row1-col3,
+        .row3-col1,
+        .row3-col3{
+            height: 100%;
+            width: 40%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* border: 2px solid black; */
+        }
+        .row2-col1,
+        .row2-col3{
+            height: 40%;
+            width: 100%;
+        }
+        .row1-col2,
+        .row3-col2{
+            height: 100%;
+            width: 25%;
+        }
+         .row2-col2{
+            height: 100%;
+            width:24.7%;
+            position: relative;
+         }
+
+        .yellow{
+            background-color: yellow;
+        }
+        .green{
+             background-color: green;
+        }
+        .red{
+          background-color: red;
+        }
+        .blue{
+         background-color: blue;
+        }
+        .white{
+            background-color: #fff;
+        }
+        .row1-col1-child,
+        .row1-col3-child,
+        .row3-col1-child,
+        .row3-col3-child{
+            height: 70%;
+            width: 70%;
+            /* margin :35px auto; */
+        }
+        .row1-col1-child>div,
+        .row1-col3-child>div,
+        .row3-col1-child>div,
+        .row3-col3-child>div{
+            height: 35%;
+            width: 35%;
+            margin: 7.5%;
+            float: left;
+            box-shadow:0 3px 6px rgba(0,0,0,.16), 0 3px 6px rgba(0,0,0,.23);
+            transition: all 0.3s cubic-bezier(.25,.8,25,1);
+        }
+        .row1-col1-child>div:hover,
+        .row1-col3-child>div:hover,
+        .row3-col1-child>div:hover,
+        .row3-col3-child>div:hover{
+            box-shadow: -2px 14px 28px rgba(0,0,0,.25)
+            ,-2px 10px 28px rgba(0,0,0,.22);
+        }
+        .row1-col2>div,.row3-col2>div{
+            width: 33.33%;
+            height: 16.667%;
+            float:left;
+            border:1px solid black;
+
+        }
+        .row2-col1{
+            height: 100%;
+            width: 40%;
+        }
+        .row2-col1>div{
+            height:33.33%;
+            width:16.667%;
+            float:left;
+            border:1px solid black;
+           
+        }
+        .row2-col3{
+            height: 100%;
+            width: 40%;
+        }
+        .row2-col3>div{
+            height:33.33%;
+            width:16.667%;
+            float:left;
+            border:1px solid black;
+           
+        }
+        .winer-yellow{
+             height: 0px;
+             width:0px;
+             border-bottom: 66px solid transparent;
+             border-top: 64px solid transparent;
+             border-left: 67px solid yellow;
+             position: absolute;
+             left: 0px;
+             bottom: 0.3px;
+            
+        }
+        .winer-green{
+             height: 0px;
+             width:0px;
+             border-top: 67px solid green;
+             border-left: 70px solid transparent;
+             border-right: 72px solid transparent;
+             position: absolute;
+             top: 0px;
+             left: 6px; 
+        }
+        .winer-red{
+             height: 0px;
+             width:0px;
+             border-bottom: 67px solid red;
+             border-left: 68px solid transparent;
+             border-right: 70px solid transparent;
+             position: absolute;
+             bottom: 0px;
+             left: 7px; 
+        }
+        .winer-blue{
+             height: 0px;
+             width:0px;
+             border-bottom: 67px solid transparent;
+             border-right: 72px solid blue;
+             border-top: 65px solid transparent;
+             position: absolute;
+             right: 0px;
+            top: 0px; 
+            bottom: 8px;
+        }
+        .icon{
+            margin: 3px;
+            color: white;
+            height: 10px;
+
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="container1">
+            <div class="row1-col1 yellow">
+                <div class="row1-col1-child white">
+                    <div class="yellow"></div>
+                     <div class="yellow"></div>
+                   <div class="yellow"></div>
+                    <div class="yellow"></div>
+                </div>
+            </div>
+            <div class="row1-col2">
+                <!-- first-line -->
+                <div></div>
+                <div></div>
+                <div></div>
+                <!-- second line -->
+                 <div></div>
+                 <div class="green"></div>
+              <div class="green">
+                <div class="icon">
+                      <i class="fa-2x fa fa-star" style="color:rgb(120, 195, 7);"></i>
+                    </div>
+              </div>
+                  <!-- third-line -->
+                    <div>
+                         <div class="icon">
+                      <i class="fa-2x fa fa-star" style="color: rgb(70, 63, 63);"></i>
+                    </div>
+                    </div>
+                   <div class="green"></div>
+                    <div></div>
+                    <!-- fourth-line -->
+                     <div></div>
+                    <div class="green"></div>
+                    <div></div>
+                    <!-- fifth-line -->
+                     <div>
+                     </div>
+                    <div class="green"></div>
+                    <div></div>
+                    <!-- sixth-line -->
+                     <div></div>
+                    <div class="green"></div>
+                    <div></div>
+            </div>
+            <div class="row1-col3 green">
+                <div class="row1-col3-child white">
+                     <div class="green"></div>
+                    <div class="green"></div>
+                    <div class="green"></div>
+                    <div class="green"></div>
+                </div>
+            </div>
+        </div>
+        <div class="container2">
+            <div class="row2-col1" >
+
+                 <!-- first-line -->
+                  <div></div>
+                  <div class="yellow">
+                    <div class="icon">
+                      <i class="fa-2x fa fa-star" style="color: rgb(152, 152, 37);"></i>
+                    </div>
+                  </div>
+                  <div></div>
+                   
+                   <!-- .second-line -->
+                   <div></div>
+                   <div></div>
+                   <div></div>
+                
+                      <!-- third-line -->
+                   <div></div>
+                   <div class="yellow"></div>
+                   <div class="yellow"></div>
+
+                   <!-- fourth-line -->
+                   <div class="yellow"></div>
+                   <div class="yellow"></div>
+                    <div class="yellow"></div>
+                   <!-- fifth-line -->
+                    <div></div>
+                    <div></div>
+                    <div>
+                         <div class="icon">
+                      <i class="fa-2x fa fa-star" style="color: rgb(39, 30, 30);"></i>
+                    </div>
+                    </div>
+                  <!-- fifth-line -->
+                   <div></div>
+                    <div></div>
+                    <div></div>
+             
+                
+
+
+            </div>
+            <div class="row2-col2">
+                <!-- <div class="contain-tringale">
+                   <div class="tringale-right"></div>
+                   <div class="tringale-up"></div>
+                   <div class="tringale-left"></div>
+                   <div class="tringale-bottom"></div>
+                </div> -->
+                <div class="winer-yellow"></div>
+                <div class="winer-green"></div>
+                <div class="winer-red"></div>
+                <div class="winer-blue"></div>
+
+            </div>
+            <div class="row2-col3">
+                  <!-- first-line -->
+                  <div></div>
+                  <div  ></div>
+                  <div></div>
+                   
+                   <!-- .second-line -->
+                   <div> <div class="icon">
+                      <i class="fa-2x fa fa-star" style="color: rgb(39, 30, 30);"></i>
+                    </div></div>
+                   <div></div>
+                   <div></div>
+                
+                      <!-- third-line -->
+                   <div class="blue"></div>
+                   <div class="blue"></div>
+                  <div class="blue"></div>
+
+                   <!-- fourth-line -->
+                   <div class="blue"></div>
+                   <div class="blue"></div>
+                    <div ></div>
+                   <!-- fifth-line -->
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  <!-- fifth-line -->
+                   <div></div>
+                    <div class="blue">
+                        <div class="icon">
+                      <i class="fa-2x fa fa-star" style="color: rgb(21, 21, 114);"></i>
+                    </div>
+                    </div>
+                    <div></div>
+             
+                
+            </div>
+        </div>
+        <div class="container3">
+            <div class="row3-col1 red">
+                 <div class="row3-col1-child white">
+                     <div class="red"></div>
+                    <div class="red"></div>
+                     <div class="red"></div>
+                     <div class="red"></div>
+                 </div>
+            </div>
+            <div class="row3-col2">
+                 <div></div>
+                <div class="red"></div>
+                <div></div>
+                <!-- second line -->
+                 <div></div>
+                <div class="red"></div>
+              <div ></div>
+                  <!-- third-line -->
+                    <div></div>
+                  <div class="red"></div>
+                    <div></div>
+                    <!-- fourth-line -->
+                     <div></div>
+                    <div class="red"></div>
+                    <div> <div class="icon">
+                      <i class="fa-2x fa fa-star" style="color: rgb(39, 30, 30);"></i>
+                    </div></div>
+                    <!-- fifth-line -->
+                     <div class="red">
+                        <div class="icon">
+                      <i class="fa-2x fa fa-star" style="color:rgb(123, 16, 16);"></i>
+                    </div>
+                     </div>
+                     <div class="red"></div>
+                    <div></div>
+                    <!-- sixth-line -->
+                     <div></div>
+                    <div ></div>
+                    <div></div>
+            </div>
+            <div class="row3-col3 blue">
+                 <div class="row3-col3-child white">
+                     <div class="blue"></div>
+                    <div class="blue"></div>
+                     <div class="blue"></div>
+                     <div class="blue"></div>
+                 </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
